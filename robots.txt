@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://creatordailyblog.pages.dev/sitemap.xml
+Sitemap: https://creatordaily.pages.dev/sitemap.xml
 Disallow: /admin
